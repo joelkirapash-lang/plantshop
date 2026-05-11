@@ -1,0 +1,29 @@
+{
+  "plants": [
+    {
+      "id": "1",
+      "name": "Aloe",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Aloe_vera_flower_inset.png",
+      "price": 15.99
+    },
+    {
+      "id": "2",
+      "name": "ZZ Plant",
+      "image": "https://images.unsplash.com/photo-1632207691143-643e2a9a9361?w=400",
+      "price": 25.98
+    },
+    {
+      "id": "3",
+      "name": "Pothos",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Epipremnum_aureum_31082012.jpg",
+      "price": 12.11
+    },
+    {
+      "name": "casava",
+      "image": "",
+      "price": null,
+      "id": "i2-8Eq9oVhA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
